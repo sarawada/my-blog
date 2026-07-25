@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Hero food illustration">
+  <rect width="640" height="420" rx="28" fill="#fff7ed"/>
+  <circle cx="320" cy="220" r="140" fill="#f59e0b" opacity="0.15"/>
+  <rect x="180" y="140" width="280" height="180" rx="30" fill="#fff" stroke="#f59e0b" stroke-width="6"/>
+  <path d="M230 190c0-40 30-72 70-72 40 0 70 32 70 72" fill="#ef4444"/>
+  <path d="M235 220h140" stroke="#7c2d12" stroke-width="8" stroke-linecap="round"/>
+  <path d="M250 260h110" stroke="#7c2d12" stroke-width="8" stroke-linecap="round"/>
+  <path d="M210 300c20 0 40-10 55-24" stroke="#16a34a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M410 300c-18 0-36-10-50-24" stroke="#16a34a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="260" cy="160" r="10" fill="#facc15"/>
+  <circle cx="360" cy="160" r="10" fill="#facc15"/>
+  <circle cx="310" cy="154" r="8" fill="#fb923c"/>
+</svg>
